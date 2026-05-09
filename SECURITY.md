@@ -9,7 +9,7 @@ We prefer a Coordinated Vulnerability Disclosure (CVD) to properly understand an
 
 Your report should include:
 
-- Product version ([GitHub](https://github.com/yourusername/videolify/commits/master) commit hash or [DockerHub](https://hub.docker.com/r/videolify/p2p) sha256 digest hash)
+- Product version ([GitHub](https://github.com/technicalheist/videolify/commits/master) commit hash or [DockerHub](https://hub.docker.com/r/videolify/p2p) sha256 digest hash)
 - The affected component if possible (client.js, server.js, etc.)
 - A vulnerability description
 - Reproduction steps

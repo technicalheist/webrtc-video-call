@@ -11,7 +11,7 @@
 /**
  * Videolify - Client component
  *
- * @link    GitHub: https://github.com/yourusername/videolify
+ * @link    GitHub: https://github.com/technicalheist/videolify
  * @link    Official Live demo: https://yourdomain.com
  * @license For open source use: AGPLv3
  * @author  Videolify Contributors

@@ -101,7 +101,7 @@ Embedding a meeting into a service or app using an iframe.
 
 ```bash
 # clone this repo
-$ git clone https://github.com/yourusername/videolify.git
+$ git clone https://github.com/technicalheist/videolify.git
 # go to videolify dir
 $ cd videolify
 # copy .env.template to .env (edit it according to your needs)

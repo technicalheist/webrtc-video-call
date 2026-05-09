@@ -25,7 +25,7 @@ Quick start
 
 ```bash
 # Clone Videolify repo
-$ git clone https://github.com/yourusername/Videolify
+$ git clone https://github.com/technicalheist/Videolify
 # Go to videolify dir
 $ cd videolify
 # Copy .env.template to .env and edit it if needed
@@ -199,7 +199,7 @@ Make the script executable
 $ chmod +x p2pUpdate.sh
 ```
 
-Follow the commits of the Videolify project [here](https://github.com/yourusername/Videolify/commits/master)
+Follow the commits of the Videolify project [here](https://github.com/technicalheist/Videolify/commits/master)
 
 To update Your Videolify instance at latest commit, execute:
 

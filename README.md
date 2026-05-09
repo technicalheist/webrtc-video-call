@@ -56,7 +56,7 @@ Open the app in one of following **supported browser**
 - Clone this repo
 
 ```bash
-git clone https://github.com/yourusername/webrtc-video-call.git
+git clone https://github.com/technicalheist/webrtc-video-call.git
 cd webrtc-video-call
 ```
 

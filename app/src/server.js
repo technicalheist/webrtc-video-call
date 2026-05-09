@@ -30,7 +30,7 @@ dependencies: {
 /**
  * Videolify P2P - Server component
  *
- * @link    GitHub: https://github.com/yourusername/videolify
+ * @link    GitHub: https://github.com/technicalheist/videolify
  * @link    Live demo: https://yourdomain.com
  * @license For open source use: AGPLv3
  * @license For commercial or closed source, contact author@example.com

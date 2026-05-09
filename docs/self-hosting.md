@@ -28,7 +28,7 @@ $ npm install -g npm@latest
 
 ```bash
 # Clone videolify P2P repo
-$ git clone https://github.com/yourusername/videolify.git
+$ git clone https://github.com/technicalheist/videolify.git
 # Go to videolify dir
 $ cd videolify
 # Copy .env.template to .env and edit it if needed
@@ -220,7 +220,7 @@ Make the script executable
 $ chmod +x p2pUpdate.sh
 ```
 
-Follow the commits of the videolify P2P project [here](https://github.com/yourusername/videolify/commits/master)
+Follow the commits of the videolify P2P project [here](https://github.com/technicalheist/videolify/commits/master)
 
 To update Your videolify P2P instance at latest commit, execute:
 
